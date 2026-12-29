@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Scan, view the menu and pay</title>
+<meta name="description" content="A demo: one QR code on the table for the menu and the bill.">
+<meta property="og:title" content="One QR code for the menu and the bill">
+<meta property="og:description" content="Try it as a guest. This is a demo, no money moves.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#143D30">
+<link rel="icon" href="icon.svg">
+<link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/marcellus-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside class="side">
+  <h1>One QR code for the menu and the bill</h1>
+  <p>Guests scan the code on their table, then view the menu or pay from their phone. There is no app to download.</p>
+  <div class="side-qr"><div id="side-qr"></div><p>Scan this to try it on your phone.</p></div>
+</aside>
+<div class="device"><div id="app"></div></div>
+<noscript>This demo needs JavaScript.</noscript>
+<script src="restaurant.js"></script>
+<script src="qrcode.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
